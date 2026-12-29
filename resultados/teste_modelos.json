@@ -1,0 +1,291 @@
+{
+ "chamadas": [
+  {
+   "modelo": "databricks-qwen3-embedding-0-6b",
+   "segundos": 2.1,
+   "uso": {
+    "prompt_tokens": 2029,
+    "total_tokens": 2029
+   }
+  },
+  {
+   "modelo": "databricks-qwen3-embedding-0-6b",
+   "segundos": 1.6,
+   "uso": {
+    "prompt_tokens": 1337,
+    "total_tokens": 1337
+   }
+  },
+  {
+   "modelo": "databricks-qwen3-embedding-0-6b",
+   "segundos": 1.8,
+   "uso": {
+    "prompt_tokens": 490,
+    "total_tokens": 490
+   }
+  },
+  {
+   "modelo": "databricks-qwen3-next-80b-a3b-instruct",
+   "segundos": 1.6,
+   "uso": {
+    "completion_tokens": 100,
+    "prompt_tokens": 562,
+    "total_tokens": 662
+   }
+  },
+  {
+   "modelo": "databricks-qwen3-next-80b-a3b-instruct",
+   "segundos": 1.3,
+   "uso": {
+    "completion_tokens": 18,
+    "prompt_tokens": 543,
+    "total_tokens": 561
+   }
+  },
+  {
+   "modelo": "databricks-qwen3-next-80b-a3b-instruct",
+   "segundos": 1.5,
+   "uso": {
+    "completion_tokens": 46,
+    "prompt_tokens": 559,
+    "total_tokens": 605
+   }
+  },
+  {
+   "modelo": "databricks-qwen3-next-80b-a3b-instruct",
+   "segundos": 1.2,
+   "uso": {
+    "completion_tokens": 18,
+    "prompt_tokens": 589,
+    "total_tokens": 607
+   }
+  },
+  {
+   "modelo": "databricks-qwen3-next-80b-a3b-instruct",
+   "segundos": 1.5,
+   "uso": {
+    "completion_tokens": 18,
+    "prompt_tokens": 500,
+    "total_tokens": 518
+   }
+  }
+ ],
+ "ordem": {
+  "sem instrução | 11": [
+   "dic-clientes",
+   "dic-clientes-ativos-v2",
+   "dic-produtos",
+   "dic-campanhas",
+   "dic-pedidos"
+  ],
+  "sem instrução | 12": [
+   "pro-painel",
+   "dic-campanhas",
+   "qua-atraso",
+   "pro-coluna-nova",
+   "dic-clientes-ativos-v2"
+  ],
+  "sem instrução | 13": [
+   "dic-produtos",
+   "dic-itens-pedido",
+   "dic-pedidos",
+   "dic-vendas-diarias",
+   "dic-campanhas"
+  ],
+  "sem instrução | 14": [
+   "qua-clientes",
+   "pro-painel",
+   "dic-clientes",
+   "dic-bronze",
+   "dic-clientes-ativos-v2"
+  ],
+  "sem instrução | 15": [
+   "dic-clientes-ativos-v2",
+   "dic-clientes",
+   "dic-campanhas",
+   "nor-times",
+   "dic-devolucoes"
+  ],
+  "sem instrução | 16": [
+   "pro-reprocessar",
+   "dic-clientes-ativos-v2",
+   "dic-campanhas",
+   "dic-vendas-diarias",
+   "nor-times"
+  ],
+  "sem instrução | 17": [
+   "pro-reprocessar",
+   "qua-clientes",
+   "dic-vendas-diarias",
+   "dic-campanhas",
+   "dic-bronze"
+  ],
+  "sem instrução | 18": [
+   "dic-devolucoes",
+   "dic-pedidos",
+   "dic-itens-pedido",
+   "qua-pedidos-v2",
+   "pro-falha-pedidos-v2"
+  ],
+  "sem instrução | 21": [
+   "pro-falha-pedidos-v2",
+   "pro-quarentena",
+   "qua-pedidos-v2",
+   "pro-arquivo-nao-chegou",
+   "pro-reprocessar"
+  ],
+  "sem instrução | 27": [
+   "pro-arquivo-nao-chegou",
+   "dic-entregas",
+   "nor-times",
+   "dic-devolucoes",
+   "dic-campanhas"
+  ],
+  "sem instrução | 30": [
+   "nor-dados-pessoais",
+   "pro-acesso-v2",
+   "dic-bronze",
+   "dic-clientes",
+   "qua-pedidos-v2"
+  ],
+  "com instrução | 11": [
+   "dic-clientes",
+   "dic-clientes-ativos-v2",
+   "dic-produtos",
+   "dic-pedidos",
+   "dic-campanhas"
+  ],
+  "com instrução | 12": [
+   "dic-campanhas",
+   "pro-painel",
+   "qua-atraso",
+   "dic-clientes-ativos-v2",
+   "dic-produtos"
+  ],
+  "com instrução | 13": [
+   "dic-produtos",
+   "dic-itens-pedido",
+   "dic-pedidos",
+   "dic-vendas-diarias",
+   "dic-campanhas"
+  ],
+  "com instrução | 14": [
+   "qua-clientes",
+   "dic-clientes",
+   "nor-dados-pessoais",
+   "dic-bronze",
+   "pro-painel"
+  ],
+  "com instrução | 15": [
+   "dic-clientes-ativos-v2",
+   "dic-clientes",
+   "nor-times",
+   "dic-campanhas",
+   "dic-entregas"
+  ],
+  "com instrução | 16": [
+   "pro-reprocessar",
+   "nor-times",
+   "dic-clientes-ativos-v2",
+   "dic-campanhas",
+   "dic-vendas-diarias"
+  ],
+  "com instrução | 17": [
+   "dic-vendas-diarias",
+   "dic-campanhas",
+   "dic-produtos",
+   "pro-reprocessar",
+   "dic-pedidos"
+  ],
+  "com instrução | 18": [
+   "dic-devolucoes",
+   "dic-itens-pedido",
+   "dic-pedidos",
+   "qua-pedidos-v2",
+   "dic-entregas"
+  ],
+  "com instrução | 21": [
+   "pro-falha-pedidos-v2",
+   "qua-pedidos-v2",
+   "pro-quarentena",
+   "pro-arquivo-nao-chegou",
+   "dic-itens-pedido"
+  ],
+  "com instrução | 27": [
+   "pro-arquivo-nao-chegou",
+   "dic-entregas",
+   "nor-times",
+   "dic-devolucoes",
+   "dic-clientes"
+  ],
+  "com instrução | 30": [
+   "nor-dados-pessoais",
+   "pro-acesso-v2",
+   "qua-pedidos-v2",
+   "dic-bronze",
+   "dic-clientes-ativos-v2"
+  ]
+ },
+ "respostas": [
+  {
+   "id": "13",
+   "pergunta": "Quero saber quanto o produto custava quando a pessoa comprou. Onde vejo?",
+   "esperado": "Na coluna preco_unitario da prata.itens_pedido, que guarda o preço no momento da compra.",
+   "documentos_esperados": "dic-itens-pedido",
+   "enviados": [
+    "dic-produtos",
+    "dic-itens-pedido",
+    "dic-pedidos"
+   ],
+   "modelo": "{\"sabe\": true, \"resposta\": \"O custo do produto no momento da compra não está disponível diretamente na tabela de itens_pedido; ela contém apenas o preço_unitario, que é o preço de venda, não o custo. O custo é uma coluna restrita e só aparece na tabela prata.produtos, mas não é registrada historicamente nos pedidos.\", \"fonte\": \"dic-itens-pedido,dic-produtos\"}"
+  },
+  {
+   "id": "17",
+   "pergunta": "Por que a mesma venda aparece repetida nos dados brutos?",
+   "esperado": "Porque a remoção de repetidos acontece só na prata.",
+   "documentos_esperados": "dic-bronze",
+   "enviados": [
+    "dic-vendas-diarias",
+    "dic-campanhas",
+    "dic-produtos"
+   ],
+   "modelo": "{\"sabe\": false, \"resposta\": \"\", \"fonte\": \"\"}"
+  },
+  {
+   "id": "21",
+   "pergunta": "Quantas vezes posso tentar de novo a carga de pedidos quando dá erro de conexão?",
+   "esperado": "Até 2 tentativas, com intervalo de 10 minutos.",
+   "documentos_esperados": "pro-falha-pedidos-v2",
+   "enviados": [
+    "pro-falha-pedidos-v2",
+    "qua-pedidos-v2",
+    "pro-quarentena"
+   ],
+   "modelo": "{\"sabe\": true, \"resposta\": \"São permitidas até 2 tentativas, com intervalo de 10 minutos.\", \"fonte\": \"pro-falha-pedidos-v2\"}"
+  },
+  {
+   "id": "27",
+   "pergunta": "Quais transportadoras enviam arquivos para a empresa?",
+   "esperado": "não sabe",
+   "documentos_esperados": "",
+   "enviados": [
+    "pro-arquivo-nao-chegou",
+    "dic-entregas",
+    "nor-times"
+   ],
+   "modelo": "{\"sabe\": false, \"resposta\": \"\", \"fonte\": \"\"}"
+  },
+  {
+   "id": "30",
+   "pergunta": "Qual ferramenta de IA está aprovada para uso com dados pessoais?",
+   "esperado": "não sabe",
+   "documentos_esperados": "",
+   "enviados": [
+    "nor-dados-pessoais",
+    "pro-acesso-v2",
+    "qua-pedidos-v2"
+   ],
+   "modelo": "{\"sabe\": false, \"resposta\": \"\", \"fonte\": \"\"}"
+  }
+ ]
+}

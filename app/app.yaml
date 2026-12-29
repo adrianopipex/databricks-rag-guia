@@ -1,0 +1,8 @@
+command: ["python", "iniciar.py"]
+
+env:
+  # Chaves dos recursos adicionados ao app na tela do Databricks
+  - name: INDICE
+    valueFrom: indice
+  - name: MODELO
+    valueFrom: modelo

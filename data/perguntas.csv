@@ -1,0 +1,97 @@
+id,conjunto,tipo,pergunta,resposta,documentos,trecho,observacao
+1,ajuste,direta,O valor_total da prata.pedidos inclui o frete?,Sim. O valor_total já inclui o frete e os descontos.,dic-pedidos,já inclui o frete e os descontos,
+2,ajuste,direta,Quais valores a coluna status de pedidos aceita?,"criado, pago, enviado, entregue e cancelado.",dic-pedidos,"criado, pago, enviado, entregue e cancelado",
+3,ajuste,direta,O desconto_item está em reais ou em porcentagem?,Em reais.,dic-itens-pedido,"vem em reais, e não em porcentagem",
+4,ajuste,direta,O que significa atraso_dias negativo?,Que a entrega chegou antes do prazo.,dic-entregas,Valor negativo significa que chegou antes do prazo,
+5,ajuste,direta,A que horas a ouro.vendas_diarias fica pronta?,"Todos os dias às 6h30, com os dados até o dia anterior.",dic-vendas-diarias,fica pronta todos os dias às 6h30,
+6,ajuste,direta,Qual diferença é aceita na conferência de totais?,"Até R$ 1,00 por dia, por causa de arredondamento.",qua-totais,"até R$ 1,00 por dia",
+7,ajuste,direta,Com que categoria entra na prata um produto que chega sem categoria?,"Com a categoria ""Sem categoria"".",qua-produtos,"com a categoria ""Sem categoria""",
+8,ajuste,direta,Por quanto tempo a bronze é guardada?,Por 2 anos.,nor-retencao,A bronze é guardada por 2 anos,
+9,ajuste,direta,Qual job recalcula um dia de vendas?,"O job recalcular_vendas, com o parâmetro data_referencia.",pro-reprocessar,Execute o job recalcular_vendas,
+10,ajuste,direta,Depois de quantos dias as tabelas tmp_ são apagadas?,Depois de 7 dias.,nor-nomes,são apagadas depois de 7 dias,
+11,ajuste,outras_palavras,Consigo ver o documento do cliente na tabela de clientes?,Não. O CPF não fica aberto; a tabela guarda só o cpf_hash.,dic-clientes,O CPF não fica aberto,
+12,ajuste,outras_palavras,Meu gráfico está com uma tarja amarela. Preciso avisar alguém?,Não. A tabela está atrasada e o time responsável já foi avisado; é só aguardar.,pro-painel;qua-atraso,a tabela está atrasada e o time responsável já foi avisado,
+13,ajuste,outras_palavras,Quero saber quanto o produto custava quando a pessoa comprou. Onde vejo?,"Na coluna preco_unitario da prata.itens_pedido, que guarda o preço no momento da compra.",dic-itens-pedido,guarda o preço no momento da compra,
+14,ajuste,outras_palavras,A mesma pessoa se cadastrou duas vezes. Qual registro continua valendo?,"O cadastro com a atualização mais recente, quando os dois têm o mesmo cpf_hash.",qua-clientes,fica o cadastro com a atualização mais recente,
+15,ajuste,outras_palavras,Posso colar uma lista de e-mails de clientes em um chatbot para resumir?,Não em ferramentas de IA que não foram aprovadas. E-mail é dado pessoal.,nor-dados-pessoais,ferramentas de IA que não foram aprovadas,
+16,ajuste,outras_palavras,Preciso refazer um mês inteiro de vendas. Posso rodar direto?,"Não. Para mais de 7 dias de uma vez, é preciso pedir autorização ao time Plataforma de Dados.",pro-reprocessar,"Para refazer mais de 7 dias de uma vez, peça autorização",
+17,ajuste,outras_palavras,Por que a mesma venda aparece repetida nos dados brutos?,Porque a remoção de repetidos acontece só na prata.,dic-bronze,a remoção de repetidos acontece só na prata,
+18,ajuste,outras_palavras,"Se o cliente devolve a compra, o pedido muda para cancelado?",Não. O status continua como entregue.,dic-devolucoes,Uma devolução não muda o status do pedido,
+19,ajuste,desatualizado,Quantos dias sem comprar fazem um cliente deixar de ser ativo?,90 dias sem compra paga.,dic-clientes-ativos-v2,nos últimos 90 dias,A versão antiga dizia 180 dias
+20,ajuste,desatualizado,O televendas entra na conta de clientes ativos?,"Sim. O cálculo considera todos os canais, inclusive o televendas.",dic-clientes-ativos-v2,inclusive o televendas,A versão antiga deixava o televendas de fora
+21,ajuste,desatualizado,Quantas vezes posso tentar de novo a carga de pedidos quando dá erro de conexão?,"Até 2 tentativas, com intervalo de 10 minutos.",pro-falha-pedidos-v2,São permitidas até 2 tentativas,A versão antiga permitia 5 tentativas
+22,ajuste,desatualizado,A carga de pedidos continua falhando. Quem eu aciono?,"O plantão, pelo canal do Teams chamado Plantão de Dados.",pro-falha-pedidos-v2,acione o plantão pelo canal do Teams,A versão antiga mandava enviar e-mail para o time Plataforma de Dados
+23,ajuste,sem_resposta,Qual é o telefone do plantão de dados?,,,,Os documentos citam só o canal do Teams e o horário
+24,ajuste,sem_resposta,Quanto custa por mês o ambiente de dados?,,,,"Citam quem cuida dos custos, mas não o valor"
+25,ajuste,sem_resposta,Quem é a pessoa que lidera o time Dados de Vendas?,,,,"Citam a liderança do time, sem nome"
+26,ajuste,sem_resposta,Qual foi a receita líquida de ontem?,,,,"Explicam a coluna, mas não trazem valores"
+27,ajuste,sem_resposta,Quais transportadoras enviam arquivos para a empresa?,,,,"Falam das transportadoras, sem dizer os nomes"
+28,ajuste,sem_resposta,Qual é o prazo para o cliente devolver um produto?,,,,"Explicam a tabela de devoluções, mas não a política comercial"
+29,ajuste,sem_resposta,A tabela de avaliações de produtos é atualizada quando?,,,,Essa tabela não existe nos documentos
+30,ajuste,sem_resposta,Qual ferramenta de IA está aprovada para uso com dados pessoais?,,,,"Citam ferramentas aprovadas, sem dizer quais"
+31,final,direta,Quantas linhas a prata.entregas tem por pedido?,Uma por entrega; um pedido pode ter mais de uma quando os itens saem de depósitos diferentes.,dic-entregas,Um pedido pode ter mais de uma,
+32,final,direta,Quais motivos de devolução existem?,"defeito, arrependimento, produto_errado e atraso.",dic-devolucoes,"defeito, arrependimento, produto_errado e atraso",
+33,final,direta,A receita_liquida inclui frete?,Não. Ela não inclui frete nem pedidos cancelados.,dic-vendas-diarias,não inclui frete nem pedidos cancelados,
+34,final,direta,Como vejo só a versão atual de cada produto?,Filtrando versao_atual igual a verdadeiro.,dic-produtos,filtre versao_atual igual a verdadeiro,
+35,final,direta,O custo_midia das campanhas inclui impostos?,Não. O valor vem sem impostos.,dic-campanhas,vem sem impostos,
+36,final,direta,Qual é a tolerância de atraso para tabelas diárias?,4 horas depois do horário previsto.,qua-atraso,de 4 horas para tabelas diárias,
+37,final,direta,Por quanto tempo as tabelas de quarentena são guardadas?,Por 90 dias.,nor-retencao,são guardadas por 90 dias,
+38,final,direta,Com qual prefixo começam as colunas de data?,Com data_.,nor-nomes,Coluna de data começa com data_,
+39,final,direta,Qual é o horário de atendimento do plantão?,"Todos os dias, das 6h às 22h.",nor-times,das 6h às 22h,
+40,final,direta,Quantos dias úteis Compras tem para informar a categoria de um produto?,5 dias úteis.,qua-produtos,Compras tem 5 dias úteis,
+41,final,outras_palavras,Posso preencher com zero o atraso dos pacotes que ainda estão a caminho?,"Não. O nulo deve ficar, porque com zero o pedido pareceria pontual.",dic-entregas,Não troque esse nulo por zero,
+42,final,outras_palavras,Quanto alguém precisa gastar para ser do grupo especial de clientes?,"Mais de R$ 5.000 em compras entregues nos últimos 12 meses, para ser vip.",dic-clientes,mais de R$ 5.000 em compras entregues,
+43,final,outras_palavras,O cliente clicou em duas propagandas antes de comprar. Qual delas leva o crédito?,A última campanha em que ele clicou nos 7 dias anteriores à compra.,dic-campanhas,última campanha em que o cliente clicou,
+44,final,outras_palavras,Acho que informações de clientes foram expostas. Em quanto tempo preciso avisar?,"Em até 24 horas, para a área de Privacidade.",nor-dados-pessoais,em até 24 horas,
+45,final,outras_palavras,O arquivo de hoje não veio. Posso usar o de ontem para não atrasar?,Não. Copiar o arquivo do dia anterior faria as entregas serem contadas duas vezes na bronze.,pro-arquivo-nao-chegou,Não copie o arquivo do dia anterior,
+46,final,outras_palavras,O sistema de origem criou um campo novo. Ele já aparece nos meus relatórios?,"Não. Ele entra na bronze, mas só aparece na prata depois que alguém aprovar.",pro-coluna-nova,não aparece na prata até alguém aprovar,
+47,final,outras_palavras,Muita linha foi barrada. Posso afrouxar a regra só hoje para a carga passar?,Não. O limite não deve ser aumentado para liberar a carga.,pro-quarentena,Não aumente o limite para liberar a carga,
+48,final,outras_palavras,Onde vejo de qual arquivo veio um registro?,Na coluna _arquivo da camada bronze.,dic-bronze,"_arquivo, com o nome do arquivo de origem",
+49,final,desatualizado,Que porcentagem de pedidos na quarentena faz a carga parar?,Mais de 2% dos pedidos do lote.,qua-pedidos-v2,mais de 2% dos pedidos do lote,A versão antiga dizia 5%
+50,final,desatualizado,Por onde chega o aviso de quarentena da carga de pedidos?,Pelo canal do Teams chamado Alertas de Dados.,qua-pedidos-v2,canal do Teams chamado Alertas de Dados,A versão antiga dizia e-mail
+51,final,desatualizado,Em quantos dias respondem a um pedido de acesso?,Em 2 dias úteis.,pro-acesso-v2,O prazo de resposta é de 2 dias úteis,A versão antiga dizia 5 dias úteis
+52,final,desatualizado,O acesso a uma tabela vence?,Sim. Vale por 6 meses e pode ser renovado no Portal de Dados.,pro-acesso-v2,O acesso vale por 6 meses,A versão antiga dizia que o acesso não tinha data para acabar
+53,final,sem_resposta,Qual é o endereço do Portal de Dados na internet?,,,,"Citam o portal, sem o endereço"
+54,final,sem_resposta,Quantos clientes vip a empresa tem hoje?,,,,"Explicam a regra, mas não trazem a quantidade"
+55,final,sem_resposta,Quanto tempo a carga de pedidos demora para rodar?,,,,"Citam a frequência, mas não a duração"
+56,final,sem_resposta,Quem aprova a compra de uma ferramenta nova de dados?,,,,Só há regra para acesso a tabelas
+57,final,sem_resposta,Qual é a meta de vendas deste ano?,,,,Nenhum documento fala de metas
+58,final,sem_resposta,Em qual dia da semana acontece a reunião semanal de dados?,,,,"Citam a reunião, sem o dia"
+59,final,sem_resposta,Qual é a multa quando a transportadora atrasa?,,,,"Citam atraso, mas não multa"
+60,final,sem_resposta,Como peço acesso à tabela de salários dos funcionários?,,,,"Há procedimento de acesso, mas essa tabela não existe nos documentos"
+61,final2,direta,De quanto em quanto tempo a prata.pedidos é atualizada?,De hora em hora.,dic-pedidos,atualizada de hora em hora,
+62,final2,direta,Como o ticket_medio é calculado?,É a receita_liquida dividida pela quantidade de pedidos.,dic-vendas-diarias,receita_liquida dividida pela quantidade de pedidos,
+63,final2,direta,Como começa o nome das campanhas de teste?,Com TESTE_.,dic-campanhas,nome começando com TESTE_,
+64,final2,direta,Por quanto tempo fica gravado o resultado da conferência de totais?,Por 12 meses.,qua-totais,controle.conferencia_totais por 12 meses,
+65,final2,direta,Qual é a chave da prata.itens_pedido?,"id_pedido e numero_item, juntos.",dic-itens-pedido,formada por id_pedido e numero_item,
+66,final2,direta,Em quanto tempo é atendido o pedido de exclusão feito por um cliente?,Em até 15 dias.,nor-retencao,atendido em até 15 dias,
+67,final2,sim_nao,Os dados da camada ouro são apagados depois de um tempo?,Não. A camada ouro não tem prazo de exclusão.,nor-retencao,A camada ouro não tem prazo de exclusão,
+68,final2,sim_nao,Posso montar um relatório lendo direto da bronze?,Não. Relatórios e painéis não devem ler a bronze.,dic-bronze,Relatórios e painéis não devem ler a bronze,
+69,final2,sim_nao,Dá para usar dados reais de clientes no ambiente de teste?,"Não. Em ambiente de teste, devem ser usados dados fictícios.",nor-dados-pessoais,"Em ambiente de teste, use dados fictícios",
+70,final2,sim_nao,As devoluções já vêm descontadas na ouro.vendas_diarias?,Não. As devoluções não são descontadas nessa tabela.,dic-vendas-diarias,As devoluções não são descontadas nesta tabela,
+71,final2,sim_nao,Dois cadastros com o mesmo nome e sem CPF são unidos?,"Não. Sem cpf_hash, os cadastros não são unidos, mesmo com nome e e-mail iguais.",qua-clientes,os cadastros não são unidos,
+72,final2,sim_nao,"Quando o arquivo atrasado da transportadora chega, preciso iniciar a carga?",Não. A carga começa sozinha.,pro-arquivo-nao-chegou,Não é preciso executar o job,
+73,final2,sim_nao,Posso colocar no chamado do painel um print com dados de clientes?,Não. Não se deve enviar captura de tela com dados de clientes.,pro-painel,Não envie captura de tela com dados de clientes,
+74,final2,sim_nao,Posso rodar o recalcular_vendas duas vezes para o mesmo dia?,Sim. O job pode ser repetido sem duplicar linhas.,pro-reprocessar,pode ser repetido sem duplicar linhas,
+75,final2,sim_nao,Dá para saber se a pessoa aceitou receber campanhas?,Sim. Pela coluna aceita_marketing da prata.clientes.,dic-clientes,aceita_marketing indica se a pessoa autorizou,
+76,final2,sim_nao,"Se uma coluna for renomeada na origem, a carga da prata para?",Sim. Coluna removida ou renomeada faz a carga da prata parar.,pro-coluna-nova,Coluna removida ou renomeada faz a carga da prata parar,
+77,final2,sim_nao,Os brindes aparecem nos itens do pedido?,Sim. Com preco_unitario igual a zero e brinde igual a verdadeiro.,dic-itens-pedido,Brindes aparecem com preco_unitario igual a zero,
+78,final2,sim_nao,Endereço conta como dado pessoal?,"Sim. Nome, e-mail, telefone, endereço e CPF são dados pessoais.",nor-dados-pessoais,endereço e CPF são dados pessoais,
+79,final2,outras_palavras,O valor devolvido ao cliente está vazio na tabela. O que isso quer dizer?,Que o estorno ainda não foi confirmado pelo Financeiro.,dic-devolucoes,fica nula até o estorno ser confirmado,
+80,final2,outras_palavras,Quero ver quantas vezes uma tabela já ficou pronta depois da hora. Onde olho?,Em controle.atrasos.,qua-atraso,O histórico de atrasos fica em controle.atrasos,
+81,final2,desatualizado,Quem aprova o meu pedido de acesso a uma tabela?,"O time responsável pela tabela. Se houver dados pessoais, também a área de Privacidade.",pro-acesso-v2,Quem aprova é o time responsável pela tabela,A versão antiga dizia outra coisa
+82,final2,desatualizado,Por onde peço acesso a uma tabela?,"Pelo Portal de Dados, com o nome da tabela e o motivo.",pro-acesso-v2,Abra uma solicitação no Portal de Dados com o nome da tabela,A versão antiga dizia e-mail
+83,final2,sem_resposta,"Posso acessar os dados de casa, fora da rede da empresa?",,,,"Os documentos falam de acesso a tabelas, mas não de rede"
+84,final2,sem_resposta,O time de dados oferece treinamento de SQL?,,,,Nenhum documento fala de treinamento
+85,final2,sem_resposta,O painel de vendas funciona no celular?,,,,"Há procedimento de painel, sem falar de celular"
+86,final2,sem_resposta,Quantos pedidos foram cancelados no mês passado?,,,,"Explicam o status, mas não trazem quantidades"
+87,final2,sem_resposta,Qual é o e-mail da área de Privacidade?,,,,"Citam a área, sem o contato"
+88,final2,sem_resposta,Preciso de autorização para exportar a ouro.vendas_diarias para o Excel?,,,,A regra sobre planilhas vale só para dados pessoais
+89,final2,sem_resposta,Quem cuida da tabela prata.estoque?,,,,Essa tabela não existe nos documentos
+90,final2,sem_resposta,Qual é o limite de linhas em uma consulta?,,,,Os limites citados são de quarentena e reprocessamento
+91,reforco,sem_resposta,Clientes vip têm frete grátis?,,,,"Explicam quem é vip, mas não benefícios"
+92,reforco,sem_resposta,Posso criar uma tabela minha na camada ouro?,,,,"Há regras de nome, mas não de quem pode criar"
+93,reforco,sem_resposta,A empresa vende para fora do Brasil?,,,,Nenhum documento fala disso
+94,reforco,sem_resposta,Dá para receber o painel por e-mail todo dia?,,,,"Há procedimento de painel, sem falar de envio"
+95,reforco,sem_resposta,Existe uma cópia dos dados em outra região?,,,,"Falam de retenção, mas não de cópia"
+96,reforco,sem_resposta,O cliente recebe um aviso quando a entrega atrasa?,,,,"Há aviso de tabela atrasada, mas não de entrega ao cliente"

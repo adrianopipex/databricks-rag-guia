@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.databrickscfg
+*.db
+*.mp4
+*.wav
+*.m4a
+*.mp3
+foto.*
+voz/
+gravacoes/
+video/

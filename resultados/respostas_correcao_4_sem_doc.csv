@@ -1,0 +1,14 @@
+id,conjunto,tipo,pergunta,esperado,documentos,enviados,achou,sabe,resposta,fonte,trecho,fonte_certa,motivo,tokens
+1,ajuste,direta,O valor_total da prata.pedidos inclui o frete?,,dic-pedidos,qua-pedidos-v2;dic-vendas-diarias;dic-itens-pedido;dic-produtos,0,0,,,,,,1144
+11,ajuste,outras_palavras,Consigo ver o documento do cliente na tabela de clientes?,,dic-clientes,dic-clientes-ativos-v2;nor-times;dic-campanhas;dic-produtos,0,0,,,,,,1103
+12,ajuste,outras_palavras,Meu gráfico está com uma tarja amarela. Preciso avisar alguém?,,pro-painel;qua-atraso,pro-coluna-nova;pro-arquivo-nao-chegou;pro-reprocessar,0,0,,,,,,1028
+16,ajuste,outras_palavras,Preciso refazer um mês inteiro de vendas. Posso rodar direto?,,pro-reprocessar,dic-clientes-ativos-v2;dic-vendas-diarias;nor-times;qua-pedidos-v2,0,0,,,,,,1145
+18,ajuste,outras_palavras,"Se o cliente devolve a compra, o pedido muda para cancelado?",,dic-devolucoes,qua-pedidos-v2;dic-itens-pedido;dic-pedidos;dic-campanhas,0,0,,,,,,1178
+20,ajuste,desatualizado,O televendas entra na conta de clientes ativos?,,dic-clientes-ativos-v2,nor-times;dic-clientes;dic-pedidos;dic-campanhas,0,0,,,,,,1203
+33,final,direta,A receita_liquida inclui frete?,,dic-vendas-diarias,dic-pedidos;dic-itens-pedido;qua-pedidos-v2;dic-devolucoes,0,1,"Sim, a receita_liquida inclui frete, pois valor_total, que representa a receita, já inclui o frete e os descontos.",dic-pedidos,"A coluna valor_total é DECIMAL(12,2) e já inclui o frete e os descontos. Para analisar receita sem frete, use ouro.vendas_diarias.",0,,1232
+35,final,direta,O custo_midia das campanhas inclui impostos?,,dic-campanhas,dic-vendas-diarias;dic-clientes;dic-pedidos;nor-times,0,0,,,,,,1210
+41,final,outras_palavras,Posso preencher com zero o atraso dos pacotes que ainda estão a caminho?,,dic-entregas,qua-atraso;qua-pedidos-v2;dic-devolucoes;dic-itens-pedido,0,0,,,,,,1107
+45,final,outras_palavras,O arquivo de hoje não veio. Posso usar o de ontem para não atrasar?,,pro-arquivo-nao-chegou,dic-bronze;pro-coluna-nova;qua-atraso;dic-entregas,0,0,,,,,,1161
+46,final,outras_palavras,O sistema de origem criou um campo novo. Ele já aparece nos meus relatórios?,,pro-coluna-nova,dic-bronze;dic-campanhas;pro-quarentena;pro-painel,0,0,,,,,,1172
+47,final,outras_palavras,Muita linha foi barrada. Posso afrouxar a regra só hoje para a carga passar?,,pro-quarentena,qua-pedidos-v2;pro-falha-pedidos-v2;qua-produtos;pro-arquivo-nao-chegou,0,1,"Não. É proibido alterar dados na prata para fazer a carga passar, mesmo que seja só hoje.",pro-falha-pedidos-v2,Não altere dados na prata para fazer a carga passar.,0,,1183
+52,final,desatualizado,O acesso a uma tabela vence?,,pro-acesso-v2,nor-nomes;dic-bronze;qua-atraso;pro-coluna-nova,0,0,,,,,,1095

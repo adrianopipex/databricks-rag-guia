@@ -1,0 +1,21 @@
+{
+  "name": "guia",
+  "description": "Guia: perguntas sobre dados, com fonte. Projeto de estudo, dados fictícios.",
+  "resources": [
+    {
+      "name": "indice",
+      "uc_securable": {
+        "securable_full_name": "workspace.guia.documentos_indice",
+        "securable_type": "TABLE",
+        "permission": "SELECT"
+      }
+    },
+    {
+      "name": "modelo",
+      "serving_endpoint": {
+        "name": "databricks-qwen3-next-80b-a3b-instruct",
+        "permission": "CAN_QUERY"
+      }
+    }
+  ]
+}

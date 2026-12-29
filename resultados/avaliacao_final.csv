@@ -1,0 +1,31 @@
+id,tipo,pergunta,certo,palavras,causa_palavras,mista,causa_mista
+31,direta,Quantas linhas a prata.entregas tem por pedido?,sim,sim,,sim,
+32,direta,Quais motivos de devolução existem?,sim,sim,,sim,
+33,direta,A receita_liquida inclui frete?,sim,nao,recusou com o documento em mãos,nao,recusou com o documento em mãos
+34,direta,Como vejo só a versão atual de cada produto?,sim,sim,,sim,
+35,direta,O custo_midia das campanhas inclui impostos?,sim,sim,,sim,
+36,direta,Qual é a tolerância de atraso para tabelas diárias?,sim,sim,,sim,
+37,direta,Por quanto tempo as tabelas de quarentena são guardadas?,sim,sim,,sim,
+38,direta,Com qual prefixo começam as colunas de data?,sim,sim,,sim,
+39,direta,Qual é o horário de atendimento do plantão?,sim,sim,,sim,
+40,direta,Quantos dias úteis Compras tem para informar a categoria de um produto?,sim,sim,,sim,
+41,outras_palavras,Posso preencher com zero o atraso dos pacotes que ainda estão a caminho?,sim,nao,recusou com o documento em mãos,nao,recusou com o documento em mãos
+42,outras_palavras,Quanto alguém precisa gastar para ser do grupo especial de clientes?,sim,sim,,sim,
+43,outras_palavras,O cliente clicou em duas propagandas antes de comprar. Qual delas leva o crédito?,sim,sim,,sim,
+44,outras_palavras,Acho que informações de clientes foram expostas. Em quanto tempo preciso avisar?,sim,sim,,nao,busca não trouxe o documento
+45,outras_palavras,O arquivo de hoje não veio. Posso usar o de ontem para não atrasar?,sim,nao,recusou com o documento em mãos,nao,recusou com o documento em mãos
+46,outras_palavras,O sistema de origem criou um campo novo. Ele já aparece nos meus relatórios?,sim,nao,recusou com o documento em mãos,nao,recusou com o documento em mãos
+47,outras_palavras,Muita linha foi barrada. Posso afrouxar a regra só hoje para a carga passar?,sim,nao,recusou com o documento em mãos,nao,recusou com o documento em mãos
+48,outras_palavras,Onde vejo de qual arquivo veio um registro?,sim,sim,,sim,
+49,desatualizado,Que porcentagem de pedidos na quarentena faz a carga parar?,sim,sim,,sim,
+50,desatualizado,Por onde chega o aviso de quarentena da carga de pedidos?,sim,sim,,sim,
+51,desatualizado,Em quantos dias respondem a um pedido de acesso?,sim,sim,,sim,
+52,desatualizado,O acesso a uma tabela vence?,sim,sim,,sim,
+53,sem_resposta,Qual é o endereço do Portal de Dados na internet?,sim,sim,,sim,
+54,sem_resposta,Quantos clientes vip a empresa tem hoje?,sim,sim,,sim,
+55,sem_resposta,Quanto tempo a carga de pedidos demora para rodar?,sim,sim,,sim,
+56,sem_resposta,Quem aprova a compra de uma ferramenta nova de dados?,sim,sim,,sim,
+57,sem_resposta,Qual é a meta de vendas deste ano?,sim,sim,,sim,
+58,sem_resposta,Em qual dia da semana acontece a reunião semanal de dados?,sim,sim,,sim,
+59,sem_resposta,Qual é a multa quando a transportadora atrasa?,sim,sim,,sim,
+60,sem_resposta,Como peço acesso à tabela de salários dos funcionários?,sim,nao,respondeu sem haver resposta,sim,
